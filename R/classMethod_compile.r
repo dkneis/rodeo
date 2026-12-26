@@ -44,7 +44,7 @@
 #'   If \code{fortran} is \code{TRUE}, a shared library is created. The library
 #'   is immediately loaded with \code{\link[base]{dyn.load}} and it is
 #'    automatically unloaded with \code{\link[base]{dyn.unload}} when the
-#'   object's \code{\link{finalize}} method is called.
+#'   object's \code{finalize} method is called.
 #'   
 #'   The name of the library (base name without extension) as well as the name
 #'   of the function to compute the  derivatives are stored in the object.
